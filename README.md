@@ -19,7 +19,7 @@ Each assignment has its own instructions and dependencies:
 
 - [Assignment 1 README](a1/student/README.md)
 - [Assignment 2 README](a2/a2/README.txt)
-- [Assignment 3 README](a3/cs224n-A3-student/README.md)
+- [Assignment 3 README](a3-student/README.md)
 - [Assignment 4 README](a4/README.md)
 
 Follow the relevant assignment README to create its environment and run the coursework. Assignment 4 is still pending.
